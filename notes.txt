@@ -1,6 +1,0 @@
-width of videos and images need improvement --done
-good font needs to be selected
-form needs to be looked at perhaps valid
-pseudoclasses?? --done
-
-testing something
