@@ -7,7 +7,10 @@
 
 body {
   background-color: var(--primary);
-  color: var(--dark)
+  color: var(--dark);
+  padding: 1rem;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-size: smaller;
 }
 
 a {
@@ -36,12 +39,6 @@ a {
   text-decoration: none;
 }
 
-body {
-  background-color: var(--primary);
-  padding: 1rem;
-  font-family:Georgia, 'Times New Roman', Times, serif;
-  font-size: smaller;
-}
 
 aside {
   padding: 1rem;
@@ -72,7 +69,9 @@ img, video{
 }
 
 .logo {
-  max-width: 2rem;
+  max-width: 3rem;
+  border-radius: 2rem;
+  border: var(--extra) solid .1rem ;
 }
 
 
@@ -114,6 +113,8 @@ fieldset {
   }
   .logo {
     max-width: 5rem;
+    border-radius: 4rem;
+    border: var(--extra) solid .2rem ;
   }
   body {
     font-size: large;
