@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+</head>
+
+<body>
+  <header>
+    <a href="#main">Skip to main content</a>
+    <nav aria-label="Primary">
+      <ul>
+        <img src="../assets/images/rescue-logo_c.png" alt="logo of Twin Cities Animal Rescue" width="150">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
+        <li><a href="./about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1 id="main">Twin Cities Contact Information</h1>
+    <img src="../assets/images/rescue-volunteer_c.png" alt="A volunteer holding the paw of a golden retriever" width="450">
+    <h2>Volunteer or Adopt Interest Form</h2>
+    <form action="/interest" method="post">
+      <fieldset>
+        <legend>Contact Info:</legend>
+        <label for="name">Name:</label>
+        <input type="text" for="name" id="name" placeholder="Jane Doe" minlength="10" title="please type a name that is more than 10 characters long" required>
+        <label for="email">Email:</label>
+        <input type="email" name="email" placeholder="janedoe@gmail.com" required id="email">
+      </fieldset>
+      <span>Interest:</span>
+      <label>
+        <input type="radio" name="interest" value="volunteer"> Volunteer
+      </label>
+      <label>
+        <input type="radio" name="interest" value="foster"> Foster a pet
+      </label>
+      <label>
+        <input type="radio" name="interest" value="adoption-info"> Adoption information
+      </label>
+      <br>
+      <label for="availability">Availability: </label>
+      <input type="date" name="availability" id="availability" required >
+      <br>
+      <label for="experience">Experience with pets: </label>
+      <input type="number" name="yrs-experience" id="experience" min="0" max="120" required>
+      <br>
+      <label for="message">Short Message:</label>
+      <textarea id="message" name="message" rows="5" cols="40" minlength="30" title="not required, but if included please type more than 30 characters"></textarea>
+      <br>
+      <button type="button">Submit Interest Form</button>
+    </form>
+
+
+
+
+
+    <h2>Service Area</h2>
+    <p>Our service area include...</p>
+      <ul>
+        <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae quam tempora laboriosam omnis eaque corrupti dolorem, culpa, itaque recusandae odit vero deleniti accusamus porro ratione qui, quisquam cumque sunt ipsa.</li>
+        <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut accusantium ipsa suscipit necessitatibus dicta recusandae esse quo delectus officiis adipisci, neque doloribus consectetur possimus molestias. Aspernatur iste nemo facere iusto.</li>
+        <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dignissimos obcaecati illum quo consequuntur ab fuga amet hic facilis perspiciatis voluptatem vero asperiores, ea unde rerum dolor repellat accusamus repellendus nemo.</li>
+      </ul>
+
+    <h3>Office Hours</h3>
+    <p>Weekdays: 7AM to 6PM</p>
+    <p>Saturdays: 10AM to 4PM</p>
+    <p><strong>Sundays closed</strong></p>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer">
+      <p>Twin Cities Animal Rescue &copy; 2026</p>
+    </nav>
+  </footer>
+
+</body>
+</html>
