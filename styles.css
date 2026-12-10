@@ -11,7 +11,9 @@ body {
 }
 
 a {
-  color: var(--dark)
+  color: var(--dark);
+  font-weight: bolder;
+  font-style: italic;
 }
 
 a:hover, a:focus{
@@ -72,7 +74,6 @@ img, video{
 .logo {
   max-width: 2rem;
 }
-
 
 
 ol {
