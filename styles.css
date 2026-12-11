@@ -123,3 +123,7 @@ fieldset {
     border: var(--dark) solid .2rem;
   }
 }
+
+.hidden {
+  display:none;
+}
