@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us</title>
   <script src="./js/lightAndDarkMode.js" defer></script>
+  <script src="./js/formValidation.js" defer></script>
   <link rel="stylesheet" href="./styles.css">
 </head>
 
@@ -28,16 +29,16 @@
         <h2>Volunteer or Adopt Interest Form</h2>
         <img src="./assets/images/rescue-volunteer_c.png" alt="A volunteer holding the paw of a golden retriever" width="450">
       </section>
-    <form action="/interest" method="post">
+    <form id="interest-form" action="/interest" method="post">
       <fieldset>
         <legend>Contact Info:</legend>
         <section>
           <label for="name">Name:</label>
-            <input type="text" for="name" id="name" placeholder="Jane Doe" minlength="10" title="please type a name that is more than 10 characters long" required>
+            <input type="text" for="name" id="name" placeholder="Jane Doe" title="please type a name that is more than 10 characters long">
         </section>
         <section>
           <label for="email">Email:</label>
-          <input type="email" name="email" placeholder="janedoe@gmail.com" required id="email">
+          <input type="email" name="email" placeholder="janedoe@gmail.com" id="email">
         </section>
       </fieldset>
       <span>Interest:</span>
@@ -52,13 +53,13 @@
       </label>
       <br>
       <label for="availability">Availability: </label>
-      <input type="date" name="availability" id="availability" required >
+      <input type="date" name="availability" id="availability" >
       <br>
       <label for="experience">Experience with pets: </label>
-      <input type="number" name="yrs-experience" id="experience" min="0" max="120" required>
+      <input type="number" name="yrs-experience" id="experience">
       <br>
       <label for="message">Short Message:</label>
-      <textarea id="message" name="message" rows="5" cols="40" minlength="30" title="not required, but if included please type more than 30 characters"></textarea>
+      <textarea id="message" name="message" rows="5" cols="40"></textarea>
       <br>
       <button type="submit">Submit Interest Form</button>
     </form>
