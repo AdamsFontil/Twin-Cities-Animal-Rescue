@@ -8,7 +8,6 @@
 body {
   background-color: var(--primary);
   color: var(--dark);
-
   /* margin: 1rem; */
   /* padding: 1rem; */
   font-family:Georgia, 'Times New Roman', Times, serif;
@@ -64,6 +63,12 @@ article {
   margin: 1rem 0;
 }
 
+aside.story {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 img, video{
   max-width: 20.5rem;
 }
@@ -99,15 +104,21 @@ form {
   display: flex;
   flex-direction: column;
   gap: .25rem;
-  border: dashed .25rem var(--dark);
   padding: .25rem;
   flex-grow: 1;
+  border-top: var(--dark) .25rem dashed;
 }
 
-fieldset {
+/* fieldset {
   display: flex;
+  gap:1rem;
   flex-grow: 1;
-  justify-content: space-between;
+} */
+
+#name, #email {
+  display: inline-block;
+  min-width: 18.5rem;
+  margin-bottom: 1rem;
 }
 
 section {
@@ -122,8 +133,15 @@ section {
     padding: 2rem;
     flex-direction: row;
   }
-  img, video {
+  aside.story {
+    flex-direction: row;
+  }
+  img {
     max-width: 56rem;
+  }
+
+  video {
+    max-width: 72rem;
   }
   .logo {
     max-width: 5rem;
@@ -135,6 +153,13 @@ section {
   }
   nav {
     border: var(--dark) solid .2rem;
+  }
+  #name, #email {
+    display: inline-block;
+    width:48rem;
+  }
+  form {
+    border-left: var(--dark) .25rem dashed;
   }
 }
 

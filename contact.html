@@ -32,16 +32,16 @@
     <form id="interest-form" action="/interest" method="post">
       <fieldset>
         <legend>Contact Info:</legend>
-        <section>
+        <div>
           <label for="name">Name:</label>
-            <input type="text" for="name" id="name" placeholder="Jane Doe" title="please type a name that is more than 10 characters long">
-            <span class="error-message" id="name-error"></span>
-        </section>
-        <section>
+            <input type="text" for="name" id="name" placeholder="Jane Doe" minlength="6" title="please type a name that is more than 10 characters long" >
+        </div>
+        <span class="error-message" id="name-error"></span>
+        <div>
           <label for="email">Email:</label>
-          <input type="email" name="email" placeholder="janedoe@gmail.com" id="email">
-          <span class="error-message" id="email-error"></span>
-        </section>
+          <input type="email" name="email" placeholder="janedoe@gmail.com" id="email" minlength="6" >
+        </div>
+        <span class="error-message" id="email-error"></span>
       </fieldset>
       <span>Interest:</span>
       <label>
@@ -55,10 +55,10 @@
       </label>
       <br>
       <label for="availability">Availability: </label>
-      <input type="date" name="availability" id="availability" >
+      <input type="date" name="availability" id="availability" min="12-31-2026" max="12-31-2030" >
       <br>
       <label for="experience">Experience with pets: </label>
-      <input type="number" name="yrs-experience" id="experience">
+      <input type="number" name="yrs-experience" id="experience" min="0" max="100" >
       <span class="error-message" id="experience-error"></span>
       <br>
       <label for="message">Short Message:</label>

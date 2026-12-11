@@ -1,24 +1,24 @@
 const form = document.querySelector('#interest-form');
 
 function showError(inputId, message) {
-const input = document.querySelector(`#${inputId}`);
-const errorSpan = document.querySelector(`#${inputId}-error`);
+  const input = document.querySelector(`#${inputId}`);
+  const errorSpan = document.querySelector(`#${inputId}-error`);
 
-input.classList.add('input-error');
-errorSpan.textContent = message;
+  input.classList.add('input-error');
+  errorSpan.textContent = message;
 }
 
 function clearError(inputId) {
-const input = document.querySelector(`#${inputId}`);
-const errorSpan = document.querySelector(`#${inputId}-error`);
+  const input = document.querySelector(`#${inputId}`);
+  const errorSpan = document.querySelector(`#${inputId}-error`);
 
-input.classList.remove('input-error');
-errorSpan.textContent = '';
+  input.classList.remove('input-error');
+  errorSpan.textContent = '';
 }
 
 
 form.addEventListener('submit', function(event) {
-event.preventDefault();
+  event.preventDefault();
 
   clearError('email');
   clearError('name');
@@ -30,8 +30,8 @@ event.preventDefault();
   const email = document.querySelector('#email').value;
   const experience = document.querySelector('#experience').value
 
-  if (name.length < 8) {
-  showError('name', 'Name must be at least 8 characters');
+  if (name.length < 6) {
+  showError('name', 'Name must be at least 6 characters');
   isValid = false;
   }
 
@@ -54,7 +54,7 @@ event.preventDefault();
 
   if (isValid) {
     console.log('everything is valid')
-    // form.submit();
+    form.submit();
 
 }
 });
