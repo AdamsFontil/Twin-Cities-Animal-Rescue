@@ -21,15 +21,10 @@ const data = [
   }
 ]
 
-
-
-
-
 function renderArticles() {
   const element = data[0]
   const element1 = data[1]
   const element2 = data[2]
-  console.log('img',element.images[0])
   return `
   <article>
     <section>
@@ -61,8 +56,6 @@ function renderArticles() {
   </article>
   `;
 }
-
-
 
 
 document.getElementById("main-items").innerHTML = renderArticles()
