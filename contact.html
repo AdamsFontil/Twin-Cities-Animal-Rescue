@@ -35,10 +35,12 @@
         <section>
           <label for="name">Name:</label>
             <input type="text" for="name" id="name" placeholder="Jane Doe" title="please type a name that is more than 10 characters long">
+            <span class="error-message" id="name-error"></span>
         </section>
         <section>
           <label for="email">Email:</label>
           <input type="email" name="email" placeholder="janedoe@gmail.com" id="email">
+          <span class="error-message" id="email-error"></span>
         </section>
       </fieldset>
       <span>Interest:</span>
@@ -57,9 +59,11 @@
       <br>
       <label for="experience">Experience with pets: </label>
       <input type="number" name="yrs-experience" id="experience">
+      <span class="error-message" id="experience-error"></span>
       <br>
       <label for="message">Short Message:</label>
       <textarea id="message" name="message" rows="5" cols="40"></textarea>
+      <span class="error-message" id="message-error"></span>
       <br>
       <button type="submit">Submit Interest Form</button>
     </form>
